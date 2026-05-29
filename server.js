@@ -21,7 +21,7 @@ app.get("/pincode-check", async (req, res) => {
 
     }
 
-    const pickupPincode = "110041";
+    const pickupPincode = "122015";
 
     const response = await axios.get(
       "https://apiv2.shiprocket.in/v1/external/courier/serviceability/",
